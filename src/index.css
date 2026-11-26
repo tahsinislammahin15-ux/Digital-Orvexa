@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+    background-color: #F6F8FC;
+    color: #0E1438;
+    overflow-x: hidden;
+  }
+}
+
+.font-bangla {
+  font-family: 'Hind Siliguri', sans-serif;
+}
+
+.font-english {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom Color classes if needed */
+.bg-navy-base {
+  background-color: #080B24;
+}
+.bg-navy-surface {
+  background-color: #0E1438;
+}
+.text-navy-base {
+  color: #080B24;
+}
+.text-royal-blue {
+  color: #2B3CF2;
+}
+.bg-royal-blue {
+  background-color: #2B3CF2;
+}
+.bg-royal-hover {
+  background-color: #1E2EDB;
+}
+.bg-royal-soft {
+  background-color: #EEF2FF;
+}
+.text-accent-pink {
+  color: #EC246B;
+}
+.bg-accent-pink {
+  background-color: #EC246B;
+}
+.border-accent-pink {
+  border-color: #EC246B;
+}
+.text-hero-gold {
+  color: #F5C451;
+}
+.bg-hero-gold-tint {
+  background-color: rgba(245, 196, 81, 0.18);
+}
+.bg-whatsapp-green {
+  background-color: #16A34A;
+}
+.hover\:bg-whatsapp-hover:hover {
+  background-color: #15803D;
+}
+.border-card-border {
+  border-color: #E6ECF5;
+}
+
+/* Custom Wavy underline or decorative flourishes */
+.wavy-underline {
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: #EC246B;
+  text-underline-offset: 6px;
+}
+
+/* Infinite Marquee Animation */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: 200%;
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
